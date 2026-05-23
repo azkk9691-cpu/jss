@@ -1,0 +1,36 @@
+body{
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    height: 100vh;
+    font-family: Arial, Helvetica, sans-serif;
+    color: white;
+    background: linear-gradient(90deg, #c78b1d 0%, #d56a3c 50%, #c97b22 100%);
+}
+.timer{
+    border-radius: 5px;
+    display: flex;
+    gap: 20px;
+    width: 450px;
+    height: 150px;
+    background: rgb(242, 145, 44);
+
+}
+.box{
+    background-color: black;
+    border-radius: 10px;
+    padding: 20px;
+    text-align: center;
+    box-shadow: 0 4px 20px rgba(0,0,0,0.1);
+    height: 50px;
+    margin-top: 50px;   
+    margin: auto;
+}
+.box span{
+    margin: 0;
+    font-size: 16px;
+}
+.box p {
+    margin: 0;
+    font-size: 16px;
+}
